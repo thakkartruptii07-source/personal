@@ -1,0 +1,18 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a = 1, b = 2, c;
+		Console.Write("enter ending value: ");
+		int n = Convert.ToInt32(Console.ReadLine());
+        for (int i = 1; i <= n; i++)
+        {
+            Console.Write(a + " ");
+            c = a * b;
+            a = b;
+            b = c;
+        }
+    }
+}
