@@ -22,9 +22,15 @@ namespace overload
 		}
 		static void Main(String[] args)
 		{
-			operatorr obj=new operatorr(30,-03);
+ class program()
+ {
+		
+ static void main()
+ {
 			obj=-obj;
 			obj.display();
+   	operatorr obj=new operatorr(-30,03);
+			operatorr obj=new operatorr(30,-03);
 			
 		}
 	}
